@@ -91,7 +91,6 @@
 }
 
 /* Homepage professional links */
-
 .hero-socials {
   display: flex;
   align-items: center;
@@ -99,57 +98,20 @@
   gap: 24px;
   margin-top: 28px;
 }
-
 .hero-socials a {
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  color: #687F65;
+  color: var(--accent-dark);
   font-size: 14px;
   font-weight: 500;
   text-decoration: none;
-  transition: color 0.2s ease;
+  transition: color .2s ease;
 }
-
-.hero-socials svg {
+.hero-socials a svg {
+  display: block;
   width: 17px;
   height: 17px;
-  flex-shrink: 0;
+  flex: 0 0 17px;
 }
-
-.hero-socials a:hover {
-  color: #30382F;
-}
-
-/* Fix homepage icon sizing */
-
-.hero-socials {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 24px;
-  margin-top: 28px;
-}
-
-.hero-socials a {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  color: #687F65;
-  font-size: 14px;
-  font-weight: 500;
-  text-decoration: none;
-}
-
-.hero-socials a svg {
-  display: inline-block;
-  width: 17px !important;
-  height: 17px !important;
-  max-width: 17px;
-  max-height: 17px;
-  flex-shrink: 0;
-}
-
-.hero-socials a:hover {
-  color: #30382F;
-}
+.hero-socials a:hover { color: var(--text); }
